@@ -1,21 +1,99 @@
-<html>
-<head>
-<title>Atem - Portfolio</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body><h1>Hi, I'm Atem</h1>
-<p>I'm a junior web developer based in Kenya.<br>
-I build clean, simple web apps with React and JavaScript.<br>
-I love turning ideas into real websites that people can use.</p>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Atem is a junior web developer in Kenya building clean, simple web apps with React and JavaScript."
+    >
+    <title>Atem | Junior Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Atem, home">Atem<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-<h2>My Skills</h2>
-<p>React - JavaScript - Git - Tests</p>
+    <main>
+      <section class="hero" id="home" aria-labelledby="intro-title">
+        <p class="eyebrow">JUNIOR WEB DEVELOPER · KENYA</p>
+        <h1 id="intro-title">Hi, I’m Atem.<br>I build <span>useful things</span> for the web.</h1>
+        <p class="hero-copy">
+          I create clean, simple web apps with React and JavaScript, and love turning ideas
+          into websites people can use.
+        </p>
+        <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+      </section>
 
-<h2>My Projects</h2>
-<p>CommunityHub - Slice 12 - Tests, Docs, Hooks</p>
+      <section class="content-section" id="about" aria-labelledby="about-title">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2 id="about-title">Curious by nature, building by practice.</h2>
+        <p class="section-copy">
+          I’m a junior web developer based in Kenya. I enjoy learning through hands-on
+          projects and creating straightforward experiences that solve real problems.
+        </p>
+      </section>
 
-<h2>Contact</h2>
-<p><p><a href="https://github.com/unityatem-lgtm/CommunityHub">CommunityHub - Slice 12 - Tests, Docs, Hooks</a></p></p>
-<p>WhatsApp: <a href="https://wa.me/254748456282">Chat me on WhatsApp</a></p>
-</body>
+      <section class="content-section" id="skills" aria-labelledby="skills-title">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2 id="skills-title">My skills</h2>
+        <ul class="skill-list" aria-label="Development skills">
+          <li>React</li>
+          <li>JavaScript</li>
+          <li>Git</li>
+          <li>Testing</li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2 id="projects-title">Projects</h2>
+        <article class="project-card">
+          <div>
+            <p class="project-type">WEB APPLICATION</p>
+            <h3>CommunityHub</h3>
+            <p class="section-copy">
+              Contributions include tests, documentation, and hooks.
+            </p>
+            <ul class="project-tags" aria-label="Project topics">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>Testing</li>
+            </ul>
+          </div>
+          <a
+            class="button button-secondary"
+            href="https://github.com/unityatem-lgtm/CommunityHub"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View CommunityHub on GitHub (opens in a new tab)"
+          >View on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">LET’S CONNECT</p>
+        <h2 id="contact-title">Have a project in mind?</h2>
+        <p class="section-copy">I’d love to hear from you. Reach out and let’s talk.</p>
+        <a
+          class="button button-primary"
+          href="https://wa.me/254748456282"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Chat with me on WhatsApp <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year">2026</span> Atem. Built with care.</p>
+      <a href="https://github.com/unityatem-lgtm" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
 </html>
